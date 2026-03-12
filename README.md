@@ -1,6 +1,6 @@
 # Домашнее задание к занятию "2. DOM"
 
-[![Build status](https://ci.appveyor.com/api/projects/status/bdailumtvqx4l4b0?svg=true)](https://ci.appveyor.com/project/Alex-EDG/hw-ahj-dom-loading-and-sorting)
+[![Build status](https://ci.appveyor.com/api/projects/status/yrhdgc98lrk82ksd?svg=true)](https://ci.appveyor.com/project/Alex-EDG/hw-ahj-dom-in-memory-sorting)
 
 [Github Pages](https://alex-edg.github.io/HW_ahj_dom_in_memory_sorting/)
 
